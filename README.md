@@ -1,7 +1,7 @@
 
 <h1 style="font-size: 3em; color: #FF0000;">•  PROYECTOS EN RUBY</h1> 
 
-
+Son software creados en lenguaje de programacion Ruby, cada uno diferente al resto y con dificultades diferentes.
 Los pasos para poner en ejecución son los siguientes.
 
 
